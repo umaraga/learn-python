@@ -51,6 +51,10 @@ git commit
 
 
 git remote set-url origin https://github.com/umaraga/learn-python.git
+
+
+going to try how pull is going to work
+
 git push -u origin main
 
 
