@@ -31,7 +31,7 @@ is used to push and pull the file
 staging and unstaging
 
 
-gitadd
+gitadd (making file ready for staging)(putting the letter in cover) 
 
 
 working directory
@@ -40,5 +40,17 @@ Staging area
     |       (git commit)
 repository
  
+
+ staged -- after git add (sealing the file and adding info )
+ git reset -- to revert 
+commit ( ready to push)()
+
+conventional commit
+
+git commit 
+
+
+git remote set-url origin https://github.com/umaraga/learn-python.git
+git push -u origin main
 
 
