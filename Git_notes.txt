@@ -1,0 +1,44 @@
+Git notes
+Git is a local version control tool that tracks changes in your code, whereas GitHub is a cloud-based platform that hosts Git repositories online so teams can collaborate.
+Think of it like writing a document: Git is the "Track Changes" feature on your computer, while GitHub is Google Drive or Dropbox where you upload the file so others can view, review, and edit it with you
+
+
+Git is a version control system. Version control is a tool that helps to keep track of the changes in code
+Git is free , open source, scalable and fast
+repository where code files are stored
+two types of repository local repository and cloud repository
+local repository- files stored in the system
+cloud repository-server where everyone can access it provided permission is given
+create new repository (cloud environment)
+    repositoryname should be unique for the usename
+    public or private
+
+clone the file (local environment)
+
+    get the url 
+    in the terminal window type git clone url
+    you will get the file in your local
+
+.git folder
+
+Is the connection between the local rep and cloud rep.use to create #in commit. used to communication
+
+don't delete
+
+is used to push and pull the file
+
+
+staging and unstaging
+
+
+gitadd
+
+
+working directory
+    |           (git add)
+Staging area
+    |       (git commit)
+repository
+ 
+
+
