@@ -61,3 +61,14 @@ goint to try again
 git push -u origin main
 
 
+git checkout -b "name of the branch"
+(to create a new branch)
+
+git checkout main 
+
+    (getting in main branch)
+
+git checkout subbranch
+
+
+going to check how branch is going to work
